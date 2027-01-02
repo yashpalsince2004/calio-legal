@@ -132,7 +132,7 @@
     </ul>
 
     <h3>2. How Your Data Is Stored</h3>
-    <p>All information is saved strictly in your device's private application storage directory (<code>noBackupFilesDir/journal.json</code>) managed by Android's sandbox. No account registration or cloud login is required, and Calio does not run third-party ad SDKs or behavioral trackers.</p>
+    <p>All information is saved strictly in your device's private application storage directory (<code>noBackupFilesDir</code>) managed by Android’s sandbox. Older months and large collections are stored in separate local files. Calio keeps a local recovery copy that may include recently changed or deleted entries. After a restore, it also keeps the damaged file. Reset All Data removes these copies. No account registration or cloud login is required, and Calio does not run third-party ad SDKs or behavioral trackers.</p>
 
     <h3>3. Device Permissions</h3>
     <p>Calio requests <strong>zero dangerous Android permissions</strong>. The app does not access your camera, microphone, precise location, contacts, photos, SMS, or Health Connect unless explicitly added and consented to in a future release.</p>
